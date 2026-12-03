@@ -5,10 +5,6 @@ using UnityEngine.InputSystem.Interactions;
 
 namespace Exercises.TapMove.Scripts
 {
-    /// <summary>
-    /// Demonstrates both Tap and Hold interaction
-    /// Requirement: An action in the Input Action asset to have those to interactions.
-    /// </summary>
     public class TapMove : MonoBehaviour
     {
         [SerializeField] private LayerMask layerMask;
@@ -17,9 +13,6 @@ namespace Exercises.TapMove.Scripts
 
         [SerializeField, Tooltip("Pick the Tap/Hold action")] private InputActionReference tapReference;
 
-        /// <summary>
-        /// Add listeners for the started, canceled and performed events of the tap action
-        /// </summary>
         private void OnEnable()
         {
             // ToDo: Add listeners for the appropriate input events (started, canceled and/or performed)
