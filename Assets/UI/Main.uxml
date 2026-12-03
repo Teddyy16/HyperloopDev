@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Button text="Start" name="startButton" style="width: 80%; height: 10%; position: absolute; top: 5%; left: 10%; right: 0%;"/>
+    <ui:Button text="Quit" name="quitButton" style="width: 80%; height: 10%; position: absolute; top: 20%; left: 10%; right: 0%;"/>
+</ui:UXML>
