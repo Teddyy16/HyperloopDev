@@ -23,8 +23,8 @@ public class AccelerometerGravity : MonoBehaviour
 
     void Start()
     {
-        ball.linearDamping = damping;  
-        ball.angularDamping = damping;  
+        ball.linearDamping = damping;   // ball.drag on older Unity
+        ball.angularDamping = damping;  // ball.angularDrag on older Unity
     }
 
     void FixedUpdate()
@@ -42,7 +42,7 @@ public class AccelerometerGravity : MonoBehaviour
             Physics.gravity = Vector3.down * gravityStrength;
         }
 
-        if (ball.linearVelocity.magnitude > maxSpeed)   
+        if (ball.linearVelocity.magnitude > maxSpeed)   // ball.velocity on older Unity
             ball.linearVelocity = ball.linearVelocity.normalized * maxSpeed;
     }
 }

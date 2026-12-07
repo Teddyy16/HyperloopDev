@@ -50,7 +50,7 @@ private void SetObjectsActive(bool state)
         foreach (var obj in objectsToToggle)
         {
             if (obj != null)
-                obj.SetActive(!state);
+                obj.SetActive(state);
         }
     }
 
